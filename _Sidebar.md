@@ -1,1 +1,0 @@
-[Tutorial](https://github.com/MrBisquit/Discord-Bot-Template/wiki/tutorial)
