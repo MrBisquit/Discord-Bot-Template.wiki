@@ -1,3 +1,3 @@
 # DBT
-### Support
+### Information
 [Releases](/)
